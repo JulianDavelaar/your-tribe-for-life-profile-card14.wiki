@@ -6,4 +6,5 @@ https://github.com/SophieeDiepenmaat/the-client-website/issues/8
 https://github.com/Jarellsa/the-client-website/issues/5
 
 https://github.com/BrittVegt/the-client-website/issues/5
+
 https://github.com/BrittVegt/the-client-website/issues/6
